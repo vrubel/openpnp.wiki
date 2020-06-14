@@ -1,1 +1,3 @@
 Тут будет инфа о своей железке
+
+.. image:: images/mosfet-input-output.png
